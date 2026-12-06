@@ -11,15 +11,13 @@ abstract: >-
   entries for machine use.
 type: software
 authors:
-  - given-names: "Long Quan"
-    family-names: "Zhu"
-    orcid: "https://orcid.org/0009-0004-4540-8082"
-    affiliation: "iLang Inc."
+  - name: "iLang Inc."
+    website: "https://ilang.ai"
 repository-code: "https://github.com/ilang-ai/ilang-dict"
 url: "https://github.com/ilang-ai/ilang-dict"
 license: MIT
-version: "2.3.2"
-date-released: "2026-11-27"
+version: "2.3.3"
+date-released: "2026-12-06"
 keywords:
   - iLang
   - dictionary

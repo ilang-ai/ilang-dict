@@ -33,15 +33,14 @@ The complete verb dictionary for iLang v5.0, the native language of artificial i
 
 ## Genesis
 
-Max (@SUN) designed, Claude Opus co-authored, GPT red-teamed.
+iLang Inc. designed, Claude Opus co-authored, GPT red-teamed.
 
 iLang Inc. | Palm Media Technology | ilang:v5.0:2026-07-03
 
 - Official site: [https://ilang.ai](https://ilang.ai)
 - Specification: [https://ilang.ai/spec/](https://ilang.ai/spec/)
 - Protocol spec concept DOI: [10.5281/zenodo.21821452](https://doi.org/10.5281/zenodo.21821452)
-- Creator: [Long Quan Zhu](https://orcid.org/0009-0004-4540-8082) (Max, @SUN)
-- Company: iLang Inc.
+- Creator: iLang Inc.
 
 ---
 
@@ -542,7 +541,7 @@ Full grammar: [SPEC-v5.0.md, Part III](https://github.com/ilang-ai/ilang-spec/bl
 
 ---
 
-iLang v5.0 | Max (@SUN) designed, Claude Opus co-authored, GPT red-teamed.
+iLang v5.0 | iLang Inc. designed, Claude Opus co-authored, GPT red-teamed.
 iLang Inc. | Palm Media Technology | MIT License
 ilang.ai | github.com/ilang-ai
 
