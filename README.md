@@ -14,6 +14,8 @@ license: mit
 
 # iLang Dictionary v5.0
 
+[![iLang in use](https://ilang.ai/api/pulse-badge)](https://ilang.ai/pulse/)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22865123.svg)](https://doi.org/10.5281/zenodo.22865123)
 
 **What iLang is.** iLang is I Language, the native language of AI; in human terms, a protocol. The full statement is on [ilang.ai](https://ilang.ai/faq/).
