@@ -10,6 +10,10 @@ tags:
   - zero-ambiguity
   - semantic-loss
 license: mit
+task_categories:
+  - text-generation
+size_categories:
+  - n<1K
 ---
 
 # iLang Dictionary v5.0
